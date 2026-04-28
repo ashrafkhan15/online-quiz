@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A professional online quiz application. Test your knowledge across multiple topics.">
+    <title>Online Quiz Application</title>
+    <!-- Use Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. Home Screen -->
+    <main id="home-container" class="glass-panel active">
+        <h1>Online Quiz Challenge</h1>
+        <p>Test your knowledge with our interactive quiz. Ready to begin?</p>
+        <button id="start-btn" class="primary-btn">Start Quiz</button>
+    </main>
+
+    <!-- 2. Quiz Screen -->
+    <main id="quiz-container" class="glass-panel hidden">
+        <header class="quiz-header">
+            <div id="question-counter" class="counter">Question 1 of 10</div>
+            <div id="timer" class="timer">15s</div>
+        </header>
+        <div class="progress-bar-container">
+            <div id="progress-bar" class="progress-bar"></div>
+        </div>
+        <section class="question-section">
+            <h2 id="question-text">Question text will load here.</h2>
+        </section>
+        <section id="options-container" class="options-grid">
+            <!-- Options dynamically added here -->
+        </section>
+        <footer class="footer">
+            <button id="next-btn" class="primary-btn hidden">Next Question</button>
+        </footer>
+    </main>
+
+    <!-- 3. Result Screen -->
+    <main id="result-container" class="glass-panel hidden">
+        <h2>Quiz Completed!</h2>
+        <div class="score-display">
+            <span id="score-text">0</span> / <span id="total-text">10</span>
+        </div>
+        <div id="percentage-score" class="percentage">0%</div>
+        <div id="result-message" class="message">Message</div>
+        <div id="motivational-icon" class="emoji">🎯</div>
+        <button id="restart-btn" class="primary-btn">Restart Quiz</button>
+    </main>
+
+    <!-- Scripts -->
+    <script src="questions.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
